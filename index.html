@@ -1,0 +1,578 @@
+<div id="app">
+
+  <!-- TOPO INSTITUCIONAL -->
+  <header class="topbar">
+
+    <div class="government-brand">
+
+      <div class="pr-symbol">
+        PR
+      </div>
+
+      <div class="government-text">
+        <div class="government-name">
+          GOVERNO DO ESTADO DO PARANÁ
+        </div>
+
+        <div class="secretary-name">
+          SECRETARIA DA EDUCAÇÃO
+        </div>
+      </div>
+
+    </div>
+
+    <div class="topbar-title">
+      <span>NRE Curitiba</span>
+      <strong>Educação Especial</strong>
+    </div>
+
+    <div class="top-actions">
+
+      <button class="top-button" onclick="mostrarInicio()">
+        <span id="top-home-icon"></span>
+        <span>Início</span>
+      </button>
+
+      <button class="top-button" onclick="carregarDocumentos(true)">
+        <span id="top-refresh-icon"></span>
+        <span>Atualizar</span>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <div class="institutional-line"></div>
+
+
+  <div class="layout">
+
+    <!-- MENU -->
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+
+        <div class="sidebar-kicker">
+          NRE CURITIBA
+        </div>
+
+        <div class="sidebar-title">
+          Educação Especial
+        </div>
+
+        <div class="sidebar-subtitle">
+          Portal de documentação
+        </div>
+
+      </div>
+
+
+      <nav class="menu">
+
+        <button
+          class="menu-item active"
+          data-section="inicio"
+          onclick="mostrarInicio()">
+
+          <span class="menu-icon" id="icon-inicio"></span>
+          <span>Início</span>
+
+        </button>
+
+
+        <div class="menu-group">
+          ATENDIMENTOS
+        </div>
+
+
+        <button
+          class="menu-item"
+          data-section="PAEE"
+          onclick="abrirCategoria('PAEE')">
+
+          <span class="menu-icon" id="icon-PAEE"></span>
+          <span>PAEE</span>
+          <span class="menu-count" id="count-PAEE">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="PAC"
+          onclick="abrirCategoria('PAC')">
+
+          <span class="menu-icon" id="icon-PAC"></span>
+          <span>PAC</span>
+          <span class="menu-count" id="count-PAC">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="AEE-I"
+          onclick="abrirCategoria('AEE-I')">
+
+          <span class="menu-icon" id="icon-AEE-I"></span>
+          <span>AEE Integral</span>
+          <span class="menu-count" id="count-AEE-I">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="SRM MULTI"
+          onclick="abrirCategoria('SRM MULTI')">
+
+          <span class="menu-icon" id="icon-SRM-MULTI"></span>
+          <span>SRM Multi</span>
+          <span class="menu-count" id="count-SRM-MULTI">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="SRM AHSD"
+          onclick="abrirCategoria('SRM AHSD')">
+
+          <span class="menu-icon" id="icon-SRM-AHSD"></span>
+          <span>SRM AHSD</span>
+          <span class="menu-count" id="count-SRM-AHSD">0</span>
+
+        </button>
+
+
+        <div class="menu-group">
+          SERVIÇOS ESPECIALIZADOS
+        </div>
+
+
+        <button
+          class="menu-item"
+          data-section="SAREH DOMICILIAR"
+          onclick="abrirCategoria('SAREH DOMICILIAR')">
+
+          <span class="menu-icon" id="icon-SAREH-DOMICILIAR"></span>
+          <span>SAREH Domiciliar</span>
+          <span class="menu-count" id="count-SAREH-DOMICILIAR">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="SAREH HOSPITALAR"
+          onclick="abrirCategoria('SAREH HOSPITALAR')">
+
+          <span class="menu-icon" id="icon-SAREH-HOSPITALAR"></span>
+          <span>SAREH Hospitalar</span>
+          <span class="menu-count" id="count-SAREH-HOSPITALAR">0</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="TILS"
+          onclick="abrirCategoria('TILS')">
+
+          <span class="menu-icon" id="icon-TILS"></span>
+          <span>TILS</span>
+          <span class="menu-count" id="count-TILS">0</span>
+
+        </button>
+
+
+        <div class="menu-group">
+          ACERVO
+        </div>
+
+
+        <button
+          class="menu-item"
+          data-section="LEGISLAÇÃO"
+          onclick="abrirCategoria('LEGISLAÇÃO')">
+
+          <span class="menu-icon" id="icon-LEGISLACAO"></span>
+          <span>Legislação</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="FORMAÇÕES"
+          onclick="abrirCategoria('FORMAÇÕES')">
+
+          <span class="menu-icon" id="icon-FORMACOES"></span>
+          <span>Formações</span>
+
+        </button>
+
+
+        <button
+          class="menu-item"
+          data-section="OUTROS"
+          onclick="abrirCategoria('OUTROS')">
+
+          <span class="menu-icon" id="icon-OUTROS"></span>
+          <span>Outros documentos</span>
+
+        </button>
+
+      </nav>
+
+
+      <div class="sidebar-footer">
+
+        <div class="footer-accent"></div>
+
+        <strong>Núcleo Regional de Educação de Curitiba</strong>
+
+        <span>Setor de Educação Especial</span>
+
+      </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+    <main class="main-content">
+
+
+      <!-- INÍCIO -->
+      <section id="home-section" class="page-section">
+
+        <div class="breadcrumb">
+          NRE CURITIBA
+          <span>/</span>
+          EDUCAÇÃO ESPECIAL
+        </div>
+
+
+        <div class="hero">
+
+          <div class="hero-left">
+
+            <div class="hero-label">
+              PORTAL INSTITUCIONAL
+            </div>
+
+            <h1>
+              Educação Especial
+            </h1>
+
+            <p>
+              Portal de documentação do Setor de Educação Especial
+              do Núcleo Regional de Educação de Curitiba.
+            </p>
+
+
+            <div class="hero-search">
+
+              <span class="search-icon" id="search-icon"></span>
+
+              <input
+                type="text"
+                id="global-search"
+                placeholder="Pesquisar documentos..."
+                autocomplete="off"
+                oninput="pesquisaGlobal()">
+
+              <button
+                id="clear-search"
+                onclick="limparPesquisa()"
+                title="Limpar pesquisa">
+
+                ×
+
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <div class="hero-decoration">
+
+            <div class="hero-square square-one"></div>
+            <div class="hero-square square-two"></div>
+            <div class="hero-square square-three"></div>
+
+          </div>
+
+        </div>
+
+
+        <!-- INDICADORES -->
+        <div class="stats-grid">
+
+          <div class="stat-card">
+
+            <div class="stat-icon" id="stat-doc-icon"></div>
+
+            <div>
+              <strong id="total-documentos">0</strong>
+              <span>Documentos disponíveis</span>
+            </div>
+
+          </div>
+
+
+          <div class="stat-card">
+
+            <div class="stat-icon" id="stat-category-icon"></div>
+
+            <div>
+              <strong id="total-categorias">0</strong>
+              <span>Áreas de documentação</span>
+            </div>
+
+          </div>
+
+
+          <div class="stat-card">
+
+            <div class="stat-icon" id="stat-update-icon"></div>
+
+            <div>
+              <strong id="ultima-atualizacao">—</strong>
+              <span>Última atualização</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- CATEGORIAS -->
+        <div class="section-heading">
+
+          <div>
+
+            <div class="section-kicker">
+              ACESSO RÁPIDO
+            </div>
+
+            <h2>
+              Documentação por área
+            </h2>
+
+            <p>
+              Selecione uma área para consultar os documentos disponíveis.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div
+          class="category-grid"
+          id="category-grid">
+        </div>
+
+
+        <!-- RESULTADOS -->
+        <div
+          id="search-results-area"
+          class="search-results-area hidden">
+
+          <div class="section-heading">
+
+            <div>
+
+              <div class="section-kicker">
+                PESQUISA
+              </div>
+
+              <h2 id="search-title">
+                Documentos encontrados
+              </h2>
+
+            </div>
+
+          </div>
+
+          <div id="search-results"></div>
+
+        </div>
+
+      </section>
+
+
+      <!-- DOCUMENTOS -->
+      <section
+        id="documents-section"
+        class="page-section hidden">
+
+        <div class="documents-header">
+
+          <div>
+
+            <div
+              class="breadcrumb"
+              id="page-breadcrumb">
+              EDUCAÇÃO ESPECIAL
+            </div>
+
+            <h1 id="page-title">
+              Documentos
+            </h1>
+
+            <p id="page-description">
+              Consulte os documentos disponíveis.
+            </p>
+
+          </div>
+
+
+          <button
+            class="back-button"
+            onclick="mostrarInicio()">
+
+            <span id="back-icon"></span>
+            Voltar
+
+          </button>
+
+        </div>
+
+
+        <div class="category-toolbar">
+
+          <div class="local-search">
+
+            <span id="local-search-icon"></span>
+
+            <input
+              id="local-search"
+              type="text"
+              placeholder="Pesquisar nesta categoria..."
+              oninput="pesquisaLocal()">
+
+          </div>
+
+
+          <select
+            id="sort-select"
+            onchange="ordenarDocumentos()">
+
+            <option value="nome">
+              Ordenar por nome
+            </option>
+
+            <option value="recente">
+              Mais recentes
+            </option>
+
+            <option value="antigo">
+              Mais antigos
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          id="documents-list"
+          class="documents-list">
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+
+  <!-- LOADING -->
+  <div
+    id="loading"
+    class="loading-overlay">
+
+    <div class="loader-box">
+
+      <div class="spinner"></div>
+
+      <strong>Carregando documentos</strong>
+
+      <span>
+        Consultando o acervo do Drive...
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <!-- ERRO -->
+  <div
+    id="error-message"
+    class="error-box hidden">
+
+    <div class="error-icon">
+      !
+    </div>
+
+    <div>
+
+      <strong>
+        Não foi possível carregar os documentos.
+      </strong>
+
+      <p id="error-text">
+        Verifique a conexão com o Apps Script.
+      </p>
+
+      <button onclick="carregarDocumentos(true)">
+        Tentar novamente
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+
+    <div>
+
+      <strong>
+        Governo do Estado do Paraná
+      </strong>
+
+      <span>
+        Secretaria da Educação
+      </span>
+
+    </div>
+
+
+    <div>
+
+      <strong>
+        NRE Curitiba
+      </strong>
+
+      <span>
+        Setor de Educação Especial
+      </p>Rua Salvador Ferrante, 1651 - Boqueirão
+      </span>
+
+    </div>
+
+
+    <div class="footer-right">
+      Portal de documentação institucional
+    </div>
+
+  </footer>
+
+</div>
